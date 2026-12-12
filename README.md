@@ -50,6 +50,12 @@ Thay vì tập trung vào tool, repo này tập trung vào:
 
 ---
 
+### 🐍 Python
+
+1. Count Orders in Overlap Zones, then Reconcile Cell by Cell (viết lại báo cáo Power Query bằng Python, đối chiếu từng ô với bản cũ và bắt được một luật lọc sai). [repo_link](https://github.com/tramdangtai/real-world-data-problems/tree/main/03-python/delivery-overlap-reconcile)
+
+---
+
 ### 🧮 Power BI (đang cập nhật)
 
 ---
