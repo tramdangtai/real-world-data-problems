@@ -1,0 +1,4 @@
+region_key,restaurant_radius_km
+CBD,1.5
+SUB,2.5
+OUTER,3.0
