@@ -1,0 +1,9 @@
+store_code,store_name,brand,city,status
+S001,Riverside Grill,Grill House,City A,Active
+S002,Sunset Hotpot,Hotpot Co,City A,Active
+S003,Corner Coffee 1,Corner Coffee,City B,Active
+S004,Corner Coffee 2,Corner Coffee,City B,Closed
+S005,Harbor BBQ,Grill House,City C,Active
+S006,Green Tea Bar,Tea Lab,City A,Active
+S007,Night Noodle,Noodle Hub,City C,Not opened
+S008,Market Hotpot,Hotpot Co,City B,Active

@@ -39,6 +39,7 @@ Thay vì tập trung vào tool, repo này tập trung vào:
 3. SKU Replace Mapping with Record Dictionary (Power Query). [repo_link](https://github.com/tramdangtai/real-world-data-problems/tree/main/02-power-query/sku-replace-record-mapping-power-query)
 4. Optimizing Year-Based File Filtering in Power Query. [repo_link](https://github.com/tramdangtai/real-world-data-problems/tree/main/02-power-query/optimizing-year-based-file-filtering-in-power-query)
 5. Dynamic Latest File Retrieval from SharePoint Folders (Power Query) [repo_link](https://github.com/tramdangtai/real-world-data-problems/tree/main/02-power-query/dynamic-latest-file-sharepoint-power-query)
+6. Split a Formula Table into Input + Query (gỡ vòng chờ giữa Excel và Power Query, từ 168.401 công thức về 0). [repo_link](https://github.com/tramdangtai/real-world-data-problems/tree/main/02-power-query/split-formula-table-into-input-and-query)
 
 👉 Đây là những bài toán mình gặp thường xuyên về:
 - Tối ưu hiệu suất
